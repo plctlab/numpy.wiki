@@ -33,6 +33,8 @@ clang rvv_strlen.c -o rvv_strlen -I. -march=rv64gcv # Outputs nothing
 ./rvv_strlen # Outputs pass
 ```
 
+If an `Illegal instruction` error is encountered when running `./rvv_strlen`, try to set `QEMU_CPU=rv64,v=true` env. var. before entering the container to enable QEMU RVV support.
+
 ## Setup virtualenv and activate it
 
 ```bash
