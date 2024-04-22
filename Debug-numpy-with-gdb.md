@@ -1,11 +1,11 @@
 
-virtualenv
+#### virtualenv
 1. source venv/bin/active
 
-Build with debug info
+#### Build with debug info.   
 2.  CFLAGS="-O0 -g" CXXFLAGS="-O0 -g" spin build --clean -- -Dbuildtype=debug
 
-Intall
+#### Install
 3. pip install -e . --no-build-isolation
 
 4. test.py
