@@ -3,7 +3,10 @@
 1. source venv/bin/active
 
 #### Build with debug info.   
-2.  CFLAGS="-O0 -g" CXXFLAGS="-O0 -g" spin build --clean -- -Dbuildtype=debug
+2.  
+export CFLAGS="-O0 -g" 
+export CXXFLAGS="-O0 -g" 
+spin build --clean -- -Dbuildtype=debug
 
 #### Install
 3. pip install -e . --no-build-isolation
